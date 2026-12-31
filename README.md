@@ -8,13 +8,6 @@
 
 <p align="center"><a href="https://github.com/MohdZakir123/Updatto/releases/latest"><img src="https://img.shields.io/badge/Download-APK-7C6CF2?style=for-the-badge&logo=android&logoColor=white" alt="Download the APK"></a></p>
 
-<p align="center">
-  <img src="docs/updates.png" width="31%" alt="Updates screen with the app list">
-  <img src="docs/sources.png" width="31%" alt="Sources screen">
-  <img src="docs/settings.png" width="31%" alt="Settings screen">
-</p>
-<p align="center"><sub>Screens from version 1.7.0</sub></p>
-
 ## Why Updatto
 
 - **One list, one button.** Check everything at once and install what is new.

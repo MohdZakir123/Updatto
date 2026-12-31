@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.2
+- Hold an app to ignore this update only, or to ignore the app forever. Hold it again to undo.
+- All Apps now lists every enabled app on the phone. The menu can show all, user or system apps.
+- Search button next to the sort menu.
+
 ## 1.4.1
 - One plain app list everywhere: icon, name, package, then UID, size and version.
 - The icon beside each app shows where it updates from (Play Store, GitHub, Morphe, system). Tap it to open that place.

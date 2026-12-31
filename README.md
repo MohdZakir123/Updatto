@@ -2,7 +2,7 @@
 
 An Android app that checks all your apps for updates in one place: GitHub Releases, F-Droid, IzzyOnDroid, custom repositories, direct APK links and Google Play.
 
-Made by Zakiruddin. Versions before 1.5.0 were called UniDroid.
+Made by Zakiruddin.
 
 ## Download
 
